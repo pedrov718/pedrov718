@@ -1,6 +1,6 @@
 # Hi, I'm Pedro Velazquez (`@pedrov718`)
 
-Data Scientist · Machine Learning & AI Agent Engineer
+AI Agent Engineer
 
 ---
 
@@ -22,7 +22,7 @@ Data Scientist · Machine Learning & AI Agent Engineer
 
 ## About Me
 - 🔭 Focused on **data science**, **machine learning**, and **agentic AI systems**
-- 💞️ Open to collaborating on large data and applied AI projects
+- 💞️ Open to collaborating on applied AI projects
 - 📫 Reach me at **pedro.adri.velazquez@gmail.com**
 
 <!---
