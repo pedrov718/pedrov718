@@ -1,6 +1,6 @@
 # Hi, I'm Pedro Velazquez (`@pedrov718`)
 
-AI Agent Engineer
+Data Scientist ---> AI Engineer
 
 ---
 
